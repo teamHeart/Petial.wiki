@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Feyscript Reference Documentation
 
 Feyscript is a scripting language designed for creating interactive sequences of actions and events. It allows for simple and straightforward scripting of complex behaviors. \
@@ -618,4 +617,3 @@ To ensure that your Feyscript scripts are maintainable and understandable, consi
 - **Test Edge Cases**: Consider and test edge cases to ensure your scripts handle unexpected inputs gracefully.
 - **Keep Learning**: Continuously seek to improve your skills and knowledge of Feyscript and related technologies.
 - **Have Fun**: Enjoy the process of creating and experimenting with Feyscript!
->>>>>>> 3104484cc8018e463cf43bb35e2b9007e52e7788
