@@ -1,7 +1,7 @@
 # Feyscript Reference Documentation
 
 Feyscript is a scripting language designed for creating interactive sequences of actions and events. It allows for simple and straightforward scripting of complex behaviors. \
-This document provides a comprehensive reference for the Feyscript language, including its syntax, commands, and usage examples. \
+This document provides a comprehensive reference for the Feyscript language, including its syntax, commands, and usage examples.
 
 ## Table of Contents
 
